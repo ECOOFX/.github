@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-    <sub>Hello, in this Organization you will find the highest quality resources produced by ECOOFX</sub>
+    <sub>Hello, in this Organization you will find the highest quality resources produced by ECCOFX</sub>
 </div>
 
 <br/>
